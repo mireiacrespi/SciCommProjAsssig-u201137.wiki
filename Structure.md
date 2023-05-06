@@ -1,0 +1,1 @@
+Explicar cada funció etc etc
