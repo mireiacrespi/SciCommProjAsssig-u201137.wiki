@@ -1,0 +1,1 @@
+explicar pas a pas instruccions per jugar
