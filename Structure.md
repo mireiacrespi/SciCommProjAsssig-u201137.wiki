@@ -34,4 +34,4 @@ This functions goes through all the board to check if there is some blank space,
 
 **main**
 Here, all the functions are used in order to complete the game's structure. Right after the board is created and the game mode is chosen, first is checked if theres a draw and then a loop starts depending the chosen mode. 
-In these loops, first functions to be used are_ tirada_jugador1 _and_ enseynar_taulell _, in this order, then it is checked if there are four pieces connected in any direction. Following, depending on the game mode chosen, the code repeats but for function_ tirada_jugador2 _or_ tirada_maquina_.
+In these loops, first functions to be used are _tirada_jugador1_ and _enseynar_taulell_, in this order, then it is checked if there are four pieces connected in any direction. Following, depending on the game mode chosen, the code repeats but for function _tirada_jugador2_ or _tirada_maquina_.
