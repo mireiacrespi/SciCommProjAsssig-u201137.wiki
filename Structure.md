@@ -6,7 +6,7 @@ This function initialize the board, a matrix with 6 lines and 7 columns is made 
 This function prints de matrix created as the board but with "|" in between every space to make the board more easy to understand and good-looking. It is used every time the board has to be shown.
 
 **mode_joc**
-This one changes a variable when the player selects that he/she wants to play versus a friend or the machine by entering "1" or "2", if the input is not one of this two options, the code repeats the question until one of the two options is chosen. This function is used just after the_ crear_taulell _function. If "1" is selected, this means playing with a friend, the variable "joc" is set as True, if "2" is selected, then "joc" is False.
+This one changes a variable when the player selects that he/she wants to play versus a friend or the machine by entering "1" or "2", if the input is not one of this two options, the code repeats the question until one of the two options is chosen. This function is used just after the _crear_taulell_ function. If "1" is selected, this means playing with a friend, the variable "joc" is set as True, if "2" is selected, then "joc" is False.
 
 **tirada_jugador1**
 This function asks player one where he/she wants to place its piece. It makes sure that the column exists (number between 1 to 7) and that the column selected is not full and then places an "X" in the lowest row available in that column.
